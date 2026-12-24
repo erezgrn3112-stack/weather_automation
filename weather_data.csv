@@ -154382,3 +154382,35 @@ timestamp,local_time,city,country,continent,temp,humidity,description
 1798078027,2026-12-24 02:07:07,Reykjavik,Iceland,Europe,4.34,62,overcast clouds
 1798078027,2026-12-23 16:07:07,Honolulu,USA,Oceania,24.4,66,scattered clouds
 1798077810,2026-12-24 04:03:30,Cape Town,South Africa,Africa,17.21,63,clear sky
+1798105168,2026-12-24 04:39:28,New York,USA,North America,15.12,94,moderate rain
+1798104896,2026-12-24 01:34:56,Los Angeles,USA,North America,9.04,35,clear sky
+1798104827,2026-12-24 01:33:47,San Francisco,USA,North America,7.62,70,broken clouds
+1798105261,2026-12-24 04:41:01,Toronto,Canada,North America,12.39,95,overcast clouds
+1798104912,2026-12-24 03:35:12,Mexico City,Mexico,North America,14.04,72,broken clouds
+1798105327,2026-12-24 09:42:07,London,UK,Europe,10.37,81,overcast clouds
+1798105328,2026-12-24 10:42:08,Paris,France,Europe,7.39,91,scattered clouds
+1798105086,2026-12-24 10:38:06,Berlin,Germany,Europe,7.38,97,scattered clouds
+1798105381,2026-12-24 10:43:01,Zurich,Switzerland,Europe,6.2,78,overcast clouds
+1798105194,2026-12-24 10:39:54,Rome,Italy,Europe,7.77,76,clear sky
+1798105176,2026-12-24 11:39:36,Athens,Greece,Europe,12.6,93,overcast clouds
+1798105228,2026-12-24 18:40:28,Tokyo,Japan,Asia,12.6,57,light rain
+1798105261,2026-12-24 17:41:01,Singapore,Singapore,Asia,32.6,61,broken clouds
+1798105415,2026-12-24 18:43:35,Seoul,South Korea,Asia,3.76,60,haze
+1798105428,2026-12-24 15:13:48,Mumbai,India,Asia,30,48,smoke
+1798105446,2026-12-24 16:44:06,Bangkok,Thailand,Asia,31.81,44,few clouds
+1798105180,2026-12-24 13:39:40,Dubai,UAE,Asia,24.82,25,clear sky
+1798105459,2026-12-24 09:44:19,Rabat,Morocco,Africa,11.37,58,clear sky
+1798105181,2026-12-24 11:39:41,Cairo,Egypt,Africa,27.33,13,haze
+1798105473,2026-12-24 11:44:33,Johannesburg,South Africa,Africa,13.68,79,overcast clouds
+1798105479,2026-12-24 12:44:39,Nairobi,Kenya,Africa,34.51,57,scattered clouds
+1798105480,2026-12-24 06:44:40,Buenos Aires,Argentina,South America,23.8,84,overcast clouds
+1798105481,2026-12-24 06:44:41,Rio de Janeiro,Brazil,South America,27.99,94,clear sky
+1798105481,2026-12-24 06:44:41,Santiago,Chile,South America,15.65,83,overcast clouds
+1798105484,2026-12-24 04:44:44,Bogota,Colombia,South America,12.14,93,scattered clouds
+1798105491,2026-12-24 04:44:51,Lima,Peru,South America,26.07,82,scattered clouds
+1798105425,2026-12-24 20:43:45,Sydney,Australia,Oceania,15.5,84,light intensity shower rain
+1798105437,2026-12-24 20:43:57,Melbourne,Australia,Oceania,16.37,73,broken clouds
+1798105502,2026-12-24 22:45:02,Auckland,New Zealand,Oceania,19.25,75,broken clouds
+1798105503,2026-12-24 09:45:03,Reykjavik,Iceland,Europe,4.77,81,light intensity drizzle rain
+1798105504,2026-12-23 23:45:04,Honolulu,USA,Oceania,22.44,75,light rain
+1798105505,2026-12-24 11:45:05,Cape Town,South Africa,Africa,25.89,35,clear sky
