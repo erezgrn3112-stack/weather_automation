@@ -155014,3 +155014,43 @@ timestamp,local_time,city,country,continent,temp,humidity,description
 1798407898,2026-12-27 21:44:58,Reykjavik,Iceland,Europe,2.77,87,overcast clouds
 1798407898,2026-12-27 11:44:58,Honolulu,USA,Oceania,23.92,58,broken clouds
 1798407667,2026-12-27 23:41:07,Cape Town,South Africa,Africa,22.64,67,clear sky
+1798422249,2026-12-27 20:44:09,New York,USA,North America,7.23,72,broken clouds
+1798422498,2026-12-27 17:48:18,Los Angeles,USA,North America,17.89,45,clear sky
+1798422440,2026-12-27 17:47:20,San Francisco,USA,North America,12,83,broken clouds
+1798422243,2026-12-27 20:44:03,Toronto,Canada,North America,3.54,84,broken clouds
+1798422389,2026-12-27 19:46:29,Mexico City,Mexico,North America,14.97,31,clear sky
+1798422146,2026-12-28 01:42:26,London,UK,Europe,11.37,85,overcast clouds
+1798422105,2026-12-28 02:41:45,Paris,France,Europe,9.71,96,light intensity drizzle
+1798422381,2026-12-28 02:46:21,Berlin,Germany,Europe,4.23,87,light rain
+1798422455,2026-12-28 02:47:35,Amsterdam,Netherlands,Europe,10.57,93,broken clouds
+1798422736,2026-12-28 02:52:16,Zurich,Switzerland,Europe,5.89,86,overcast clouds
+1798422736,2026-12-28 02:52:16,Madrid,Spain,Europe,8.49,71,clear sky
+1798422736,2026-12-28 02:52:16,Rome,Italy,Europe,7.77,77,clear sky
+1798422736,2026-12-28 03:52:16,Athens,Greece,Europe,9.31,80,broken clouds
+1798422736,2026-12-28 02:52:16,Ljubljana,Slovenia,Europe,3.31,98,overcast clouds
+1798422736,2026-12-28 02:52:16,Zagreb,Croatia,Europe,5.37,86,clear sky
+1798422736,2026-12-28 10:52:16,Tokyo,Japan,Asia,7.21,51,few clouds
+1798422737,2026-12-28 09:52:17,Hong Kong,China,Asia,12.74,42,clear sky
+1798422602,2026-12-28 09:50:02,Singapore,Singapore,Asia,24.71,100,moderate rain
+1798422737,2026-12-28 10:52:17,Seoul,South Korea,Asia,0.76,55,clear sky
+1798422737,2026-12-28 09:52:17,Shanghai,China,Asia,4.88,48,clear sky
+1798422220,2026-12-28 07:13:40,Mumbai,India,Asia,21,49,smoke
+1798422737,2026-12-28 08:52:17,Bangkok,Thailand,Asia,21.63,59,broken clouds
+1798422645,2026-12-28 05:50:45,Dubai,UAE,Asia,17.01,51,clear sky
+1798422737,2026-12-28 03:52:17,Tel Aviv,Israel,Asia,15.94,59,broken clouds
+1798422737,2026-12-28 02:52:17,Abuja,Nigeria,Africa,22.24,60,broken clouds
+1798422737,2026-12-28 01:52:17,Rabat,Morocco,Africa,10.37,100,mist
+1798422737,2026-12-28 03:52:17,Cairo,Egypt,Africa,13.33,54,clear sky
+1798422737,2026-12-28 03:52:17,Johannesburg,South Africa,Africa,19.45,80,broken clouds
+1798422737,2026-12-28 04:52:17,Nairobi,Kenya,Africa,17.71,100,broken clouds
+1798422494,2026-12-27 22:48:14,Buenos Aires,Argentina,South America,22.29,60,clear sky
+1798422662,2026-12-27 22:51:02,Rio de Janeiro,Brazil,South America,28.91,79,clear sky
+1798422555,2026-12-27 22:49:15,Santiago,Chile,South America,20.73,58,clear sky
+1798422737,2026-12-27 20:52:17,Bogota,Colombia,South America,15.94,86,broken clouds
+1798422737,2026-12-27 20:52:17,Lima,Peru,South America,26.79,76,few clouds
+1798422672,2026-12-28 12:51:12,Sydney,Australia,Oceania,29.82,52,light rain
+1798422131,2026-12-28 12:42:11,Melbourne,Australia,Oceania,33.8,41,clear sky
+1798422588,2026-12-28 14:49:48,Auckland,New Zealand,Oceania,25.5,63,scattered clouds
+1798422737,2026-12-28 01:52:17,Reykjavik,Iceland,Europe,2.77,75,moderate rain
+1798422737,2026-12-27 15:52:17,Honolulu,USA,Oceania,24.93,54,broken clouds
+1798422737,2026-12-28 03:52:17,Cape Town,South Africa,Africa,20,69,clear sky
