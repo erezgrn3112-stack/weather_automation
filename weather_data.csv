@@ -155574,3 +155574,43 @@ timestamp,local_time,city,country,continent,temp,humidity,description
 1798765454,2027-01-01 01:04:14,Reykjavik,Iceland,Europe,-5.23,63,haze
 1798765200,2026-12-31 15:00:00,Honolulu,USA,Oceania,23.84,67,scattered clouds
 1798765454,2027-01-01 03:04:14,Cape Town,South Africa,Africa,18.23,71,few clouds
+1798794045,2027-01-01 04:00:45,New York,USA,North America,2.12,63,clear sky
+1798794337,2027-01-01 01:05:37,Los Angeles,USA,North America,15.76,96,moderate rain
+1798794106,2027-01-01 01:01:46,San Francisco,USA,North America,9.69,84,light rain
+1798794289,2027-01-01 04:04:49,Toronto,Canada,North America,1.9,87,overcast clouds
+1798793617,2027-01-01 02:53:37,Mexico City,Mexico,North America,11.73,56,clear sky
+1798793904,2027-01-01 08:58:24,London,UK,Europe,4.3,94,heavy intensity rain
+1798794346,2027-01-01 10:05:46,Paris,France,Europe,5.98,94,heavy intensity rain
+1798794309,2027-01-01 10:05:09,Berlin,Germany,Europe,3.44,90,clear sky
+1798794346,2027-01-01 10:05:46,Amsterdam,Netherlands,Europe,3.68,92,scattered clouds
+1798794346,2027-01-01 10:05:46,Zurich,Switzerland,Europe,4.05,69,few clouds
+1798794180,2027-01-01 10:03:00,Madrid,Spain,Europe,5.62,70,clear sky
+1798794114,2027-01-01 10:01:54,Rome,Italy,Europe,10.85,77,few clouds
+1798793978,2027-01-01 10:59:38,Athens,Greece,Europe,15.07,73,few clouds
+1798794347,2027-01-01 10:05:47,Ljubljana,Slovenia,Europe,4.08,96,overcast clouds
+1798794347,2027-01-01 10:05:47,Zagreb,Croatia,Europe,5.37,87,few clouds
+1798794037,2027-01-01 18:00:37,Tokyo,Japan,Asia,5.76,48,few clouds
+1798794347,2027-01-01 17:05:47,Hong Kong,China,Asia,16.1,45,overcast clouds
+1798794347,2027-01-01 17:05:47,Singapore,Singapore,Asia,30.16,72,broken clouds
+1798794347,2027-01-01 18:05:47,Seoul,South Korea,Asia,-8.24,62,clear sky
+1798794347,2027-01-01 17:05:47,Shanghai,China,Asia,1.88,32,clear sky
+1798794347,2027-01-01 14:35:47,Mumbai,India,Asia,32.58,43,smoke
+1798794347,2027-01-01 16:05:47,Bangkok,Thailand,Asia,33.19,40,scattered clouds
+1798793756,2027-01-01 12:55:56,Dubai,UAE,Asia,23.91,55,light rain
+1798794347,2027-01-01 11:05:47,Tel Aviv,Israel,Asia,16.7,58,scattered clouds
+1798794347,2027-01-01 10:05:47,Abuja,Nigeria,Africa,31.01,16,broken clouds
+1798794069,2027-01-01 09:01:09,Rabat,Morocco,Africa,11.37,82,broken clouds
+1798794175,2027-01-01 11:02:55,Cairo,Egypt,Africa,16.33,51,few clouds
+1798794347,2027-01-01 11:05:47,Johannesburg,South Africa,Africa,30.26,61,broken clouds
+1798794347,2027-01-01 12:05:47,Nairobi,Kenya,Africa,25.71,50,light rain
+1798794322,2027-01-01 06:05:22,Buenos Aires,Argentina,South America,17.24,76,clear sky
+1798794261,2027-01-01 06:04:21,Rio de Janeiro,Brazil,South America,27.99,89,few clouds
+1798794066,2027-01-01 06:01:06,Santiago,Chile,South America,21.74,52,clear sky
+1798794348,2027-01-01 04:05:48,Bogota,Colombia,South America,14.36,91,overcast clouds
+1798794348,2027-01-01 04:05:48,Lima,Peru,South America,25.78,83,broken clouds
+1798794348,2027-01-01 20:05:48,Sydney,Australia,Oceania,20.26,67,scattered clouds
+1798794060,2027-01-01 20:01:00,Melbourne,Australia,Oceania,19.84,59,clear sky
+1798794063,2027-01-01 22:01:03,Auckland,New Zealand,Oceania,22.76,86,broken clouds
+1798794348,2027-01-01 09:05:48,Reykjavik,Iceland,Europe,-5.23,63,clear sky
+1798794348,2026-12-31 23:05:48,Honolulu,USA,Oceania,21.7,74,overcast clouds
+1798794085,2027-01-01 11:01:25,Cape Town,South Africa,Africa,21.43,60,scattered clouds
